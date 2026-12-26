@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 const MODE_FAMILY_PREFIXES = [
   "Memory of Chaos",
   "Apocalyptic Shadow",
+  "Isee's Odyssey",
   "Pure Fiction",
   "Anomaly Arbitration",
 ];
@@ -16,6 +17,7 @@ const MODE_FAMILY_PREFIXES = [
 const MODE_COLORS: Record<string, string> = {
   "Memory of Chaos": "var(--tab-endfield)",
   "Apocalyptic Shadow": "var(--tab-hsr)",
+  "Isee's Odyssey": "var(--tab-endgame)",
   "Pure Fiction": "var(--tab-genshin)",
   "Anomaly Arbitration": "var(--tab-home)",
 };
@@ -192,6 +194,7 @@ export function Endgame() {
                     <th className="p-2">Date</th>
                     <th className="p-2">Version</th>
                     <th className="p-2">Mode</th>
+                    <th className="p-2">Tier</th>
                     <th className="p-2">Side</th>
                     <th className="p-2">Season ID</th>
                     <th className="p-2">Boss</th>
@@ -223,6 +226,7 @@ function EndgameTableRow({ row }: { row: EndgameRow }) {
       <td className="p-2">{row.Date}</td>
       <td className="p-2">{row.Version}</td>
       <td className="p-2">{row.Mode}</td>
+      <td className="p-2">{row.Tier}</td>
       <td className="p-2">{row.Side}</td>
       <td className="p-2">{row["Season ID"]}</td>
       <td className={cn("p-2", !row.Boss && "text-muted-foreground italic")}>
